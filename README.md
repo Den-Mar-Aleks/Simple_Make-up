@@ -60,10 +60,12 @@ high-resolution, photorealistic
 
 ---
 
+
 ## ⚡ Quick Links
 
 | Version | Weights | Preview |
-| [/Simple make-up.safetensors](/Simple make-up.safetensors) |
+|--------|---------|---------|
+| **Main** | [/Simple_Make-up.safetensors](/Simple_Make-up.safetensors) | <img src="PREVIEW_URL_1" width="120"> <img src="PREVIEW_URL_2" width="120"> |
 
 
 ---
