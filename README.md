@@ -64,7 +64,7 @@ high-resolution, photorealistic
 
 | Version | Weights | Preview |
 |--------|---------|---------|
-| **Main** | [/model/Simple_make-up.safetensors](/model/Simple_make-up.safetensors) | <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/model/2026-01-03.png" width="120"> <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/model/2026-01-04.png" width="120"> |
+| **Main** | [/model/Simple_make-up.safetensors](https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/model/Simple_make-up.safetensors) | <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/model/2026-01-03.png" width="120"> <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/model/2026-01-04.png" width="120"> |
 
 
 ---
