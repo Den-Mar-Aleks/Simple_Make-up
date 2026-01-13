@@ -66,7 +66,6 @@ high-resolution, photorealistic
 |--------|---------|---------|
 | **Main** | [/Simple make-up.safetensors](/Simple%20make-up.safetensors) | <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/2026-01-03.png" width="120"> <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/2026-01-04.png" width="120"> |
 
-
 ---
 
 ## 🧾 License
