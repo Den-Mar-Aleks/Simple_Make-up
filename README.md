@@ -63,6 +63,7 @@ high-resolution, photorealistic
 ## ⚡ Quick Links
 
 | Version | Weights | Preview |
+| [/Simple make-up.safetensors](/Simple make-up.safetensors) |
 
 
 ---
