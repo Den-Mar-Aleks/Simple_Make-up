@@ -1,3 +1,14 @@
+---
+license: other
+tags:
+  - lora
+  - makeup
+  - beauty
+  - stylized
+  - zit-compatible
+pipeline_tag: text-to-image
+---
+
 # 🔴 Simple_Make-up — Artistic Makeup Enhancement LoRA
 **ZIT compatible · Clean · Stylized cosmetic effect**
 
