@@ -73,7 +73,7 @@ high-resolution, photorealistic
 | Version | Weights | Preview |
 |--------|---------|---------|
 | **ZIT** | [/ZIT/Simple_make-up.safetensors](https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/ZIT/Simple_make-up.safetensors) | <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/ZIT/2026-01-03.png" width="120"> <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/ZIT/2026-01-04.png" width="120"> |
-| **FLUX** | [/FLUX/Simple Make-up FLUX.safetensors](https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/FLUX/Simple%20Make-up%20FLUX.safetensors) | <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/FLUX/2026-01-19-2.png" width="120"> <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/FLUX/2026-01-19.png" width="120"> |
+| **FLUX** | [/FLUX/Simple Make-up FLUX.safetensors](https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/FLUX/Simple_Make-up_FLUX.safetensors) | <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/FLUX/2026-01-19-2.png" width="120"> <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/FLUX/2026-01-19.png" width="120"> |
 
 ---
 
