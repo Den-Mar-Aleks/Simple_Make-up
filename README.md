@@ -6,11 +6,12 @@ tags:
   - beauty
   - stylized
   - zit-compatible
+  - flux-compatible
 pipeline_tag: text-to-image
 ---
 
-# 🔴 Simple_Make-up — Artistic Makeup Enhancement LoRA
-**ZIT compatible · Clean · Stylized cosmetic effect**
+# 🔴 Simple_Make-up — Artistic Makeup Enhancement LoRA  
+**ZIT & FLUX compatible · Clean · Stylized cosmetic effect**
 
 ---
 
@@ -37,9 +38,7 @@ All transformations remain within **safe, stylized, non-realistic cosmetic effec
 | `+0.2 → +0.7` | beauty enhancement · clean fashion makeup |
 | `+0.8 → +2` | strong glossy / editorial stylized makeup |
 
-
-
-The LoRA modifies **only cosmetic effects**
+The LoRA modifies **only cosmetic effects**.
 
 ---
 
@@ -48,7 +47,7 @@ The LoRA modifies **only cosmetic effects**
 ```yaml
 lora:
   name: "dmsnoa/jix/Simple_MUP"
-  multiplier: 0.6   # medium beauty makeup
+  multiplier: 0.6
 ```
 
 ### Recommended Base Prompt
@@ -58,8 +57,6 @@ realistic skin texture, neutral expression,
 high-resolution, photorealistic
 ```
 
-💡 No need to describe makeup — the LoRA applies stylized cosmetic patterns automatically.
-
 ---
 
 ## 🔐 Safety Notice
@@ -67,7 +64,7 @@ high-resolution, photorealistic
 - Does NOT alter identity or facial bone structure  
 - Not intended for biometric or medical usage  
 - Produces stylized, non-identifiable cosmetic effects  
-- Commercial + non-commercial use allowed under license
+- Commercial + non-commercial use allowed  
 
 ---
 
@@ -75,8 +72,8 @@ high-resolution, photorealistic
 
 | Version | Weights | Preview |
 |--------|---------|---------|
-| **Main** | [/ZIT/Simple_make-up.safetensors](https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/ZIT/Simple_make-up.safetensors) | <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/ZIT/2026-01-03.png" width="120"> <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/ZIT/2026-01-04.png" width="120"> |
-
+| **ZIT** | [/ZIT/Simple_make-up.safetensors](https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/ZIT/Simple_make-up.safetensors) | <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/ZIT/2026-01-03.png" width="120"> <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/ZIT/2026-01-04.png" width="120"> |
+| **FLUX** | [/FLUX/Simple%20Make-up%20FLUX.safetensors](https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/FLUX/Simple%20Make-up%20FLUX.safetensors) | <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/FLUX/2026-01-19-2.png" width="120"> <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/FLUX/2026-01-19.png" width="120"> |
 
 ---
 
@@ -85,7 +82,7 @@ high-resolution, photorealistic
 
 ---
 
-## ✏️ Author
+## ✏️ Author  
 Created by **dmsnoa / jix**
 
 ⭐ If this model helped you — consider starring the repository!
