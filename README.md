@@ -15,6 +15,15 @@ pipeline_tag: text-to-image
 
 ---
 
+## ⚡ Quick Links
+
+| Version | Weights | Preview |
+|--------|---------|---------|
+| **ZIT** | [/ZIT/Simple_make-up.safetensors](https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/ZIT/Simple_make-up.safetensors) | <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/ZIT/2026-01-03.png" width="120"> <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/ZIT/2026-01-04.png" width="120"> |
+| **FLUX** | [/FLUX/Simple Make-up FLUX.safetensors](https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/FLUX/Simple_Make-up_FLUX.safetensors) | <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/FLUX/2026-01-19-2.png" width="120"> <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/FLUX/2026-01-19.png" width="120"> |
+
+---
+
 ## 🔍 Overview
 **Simple_Make-up** is a makeup-focused stylization LoRA that adds **soft, artistic cosmetic enhancement** without altering:
 
@@ -68,14 +77,6 @@ high-resolution, photorealistic
 
 ---
 
-## ⚡ Quick Links
-
-| Version | Weights | Preview |
-|--------|---------|---------|
-| **ZIT** | [/ZIT/Simple_make-up.safetensors](https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/ZIT/Simple_make-up.safetensors) | <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/ZIT/2026-01-03.png" width="120"> <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/ZIT/2026-01-04.png" width="120"> |
-| **FLUX** | [/FLUX/Simple Make-up FLUX.safetensors](https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/FLUX/Simple_Make-up_FLUX.safetensors) | <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/FLUX/2026-01-19-2.png" width="120"> <img src="https://huggingface.co/dmsnoa/Simple_Make-up/resolve/main/FLUX/2026-01-19.png" width="120"> |
-
----
 
 ## 🧾 License
 **CreativeML OpenRAIL-M**
